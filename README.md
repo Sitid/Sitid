@@ -1,11 +1,11 @@
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
-  <img src="banner-light.png" alt="Fabrizio Riello — Network Analyst · Infrastructure & Security Operations">
+  <img src="banner-light.png" alt="Fabrizio Riello — Systems & Infrastructure Analyst · Networking & Security Operations">
 </picture>
 
 ---
 
-I run networking, endpoint and security tooling for a ~100-person pharmaceutical company in a GxP-regulated environment, where every change goes through change control and leaves an audit trail. I enjoy designing systems end to end, and I'm building toward **Cloud Security Engineering**.
+I run networking, endpoint and security tooling for a ~400-employee pharmaceutical company (~100 workstations, 150+ IP cameras and 30–40 production systems) in a GxP-regulated environment, where every change goes through change control and leaves an audit trail. I enjoy designing systems end to end, and I'm building toward **Cloud Security Engineering**.
 
 ### Stack
 
@@ -26,4 +26,4 @@ I run networking, endpoint and security tooling for a ~100-person pharmaceutical
 ### Now
 
 - Bachelor's in Information Systems at Universidad del Salvador (USAL)
-- Studying for CompTIA Security+, then Microsoft AZ-104
+- Preparing for Microsoft AZ-104, then HashiCorp Terraform Associate
